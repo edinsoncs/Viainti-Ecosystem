@@ -1,4 +1,4 @@
-#The Viainti Suite: Useful Products for Web 3.0
+# The Viainti Suite: Useful Products for Web 3.0
 
 # Introduction
 
@@ -12,6 +12,8 @@ From AI search engines and crypto dashboards to job platforms, open maps, and co
 ---
 
 # The Viainti Suite: 70+ Products for the Web 3.0 Era
+
+![Viainti Suite](https://academy-public.coinmarketcap.com/srd-optimized-uploads/bcf052fd5d5a4505bf55b5e7a4db53b2.png)
 
 The Viainti Suite is not just a set of tools — it’s a **massive innovation migration platform from Web 2.0 to Web 3.0**.  
 Our mission is to build and adapt more than **70 innovative and existing products**, leveraging **artificial intelligence**, **verifiable data**, and **blockchain technology** to offer modern, open, and transparent versions of the digital services millions of people use every day.
